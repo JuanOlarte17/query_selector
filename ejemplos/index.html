@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplos de querySelector</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="container">
+    <nav aria-label="Navegación principal">
+      <a href="../index.html">Inicio</a>
+      <a href="../ejercicios/index.html">Registro de aprendices</a>
+      <a href="../ejercicios/ejercicio2.html">Registro de mascotas</a>
+    </nav>
+
+    <h1>Ejemplos de querySelector</h1>
+    <p class="destacado">Escribe tu nombre para actualizar este mensaje usando selectores del DOM.</p>
+
+    <form id="formulario">
+      <label for="nombre">Tu nombre:</label>
+      <input id="nombre" name="nombre" type="text" autocomplete="given-name" required>
+      <button type="submit">Actualizar mensaje</button>
+    </form>
+    <p id="resultado" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="JS/ejemplo.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f3f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.container {
+  width: min(100% - 2rem, 960px);
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.page-header {
+  padding: 2rem 0;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+}
+
+h2 {
+  line-height: 1.25;
+}
+
+.eyebrow {
+  margin-bottom: 0.35rem;
+  color: #3156a6;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 1rem;
+}
+
+.card,
+form,
+fieldset,
+table {
+  border: 1px solid #dce3ee;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.25rem;
+}
+
+.card p:not(.eyebrow) {
+  flex: 1;
+  color: #4b5568;
+}
+
+.button,
+button {
+  display: inline-block;
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 0.65rem 1rem;
+  background: #3156a6;
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+  background: #24427f;
+}
+
+a {
+  color: #244b9a;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #9ab7ff;
+  outline-offset: 2px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+form {
+  padding: 1.25rem;
+}
+
+label {
+  display: inline-block;
+}
+
+input:not([type="checkbox"]):not([type="radio"]),
+select {
+  max-width: 100%;
+  min-height: 2.5rem;
+  border: 1px solid #aeb9ca;
+  border-radius: 0.4rem;
+  padding: 0.4rem 0.6rem;
+  font: inherit;
+}
+
+fieldset {
+  margin: 0 0 1rem;
+  padding: 1rem;
+}
+
+legend {
+  padding: 0 0.35rem;
+  font-weight: 700;
+}
+
+button + button {
+  margin-left: 0.5rem;
+  background: #5b6475;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 0.65rem;
+  border-bottom: 1px solid #dce3ee;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+th {
+  background: #edf2fb;
+}
+
+footer {
+  margin-top: 2rem;
+  color: #596579;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 1.25rem, 960px);
+    padding-top: 1rem;
+  }
+
+  form {
+    padding: 0.8rem;
+  }
+}
